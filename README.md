@@ -24,7 +24,7 @@ Drawing numbers read `14-095-tt-sss`: tt the kind of drawing (02 schematic, 06 c
 
 - [1985 - M5200 - [DWG 14-095-02-001] - INTERFACE ASSEMBLY SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5200-Controller-Module/blob/HEAD/SCHEMATICS/1985%20-%20M5200%20-%20%5BDWG%2014-095-02-001%5D%20-%20INTERFACE%20ASSEMBLY%20SCHEMATIC.jpg) · `MODULES.COMPUTERS.M5200-Controller-Module`
 - [1985 - M5200 - [DWG 14-095-06-001] - SA14-095 - INTERFACE ASSEMBLY - COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.COMPUTERS.M5200-Controller-Module/blob/HEAD/SCHEMATICS/1985%20-%20M5200%20-%20%5BDWG%2014-095-06-001%5D%20-%20SA14-095%20-%20INTERFACE%20ASSEMBLY%20-%20COMPONENT%20LAYOUT.jpg) · `MODULES.COMPUTERS.M5200-Controller-Module`
-- B14-095-06-001.jpg · `RECOVERY.WBSPS-RAW-Photos`
+- [DWG 14-095-06-001].jpg · `RECOVERY.WBSPS-RAW-Photos`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
