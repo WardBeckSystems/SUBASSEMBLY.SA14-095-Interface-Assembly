@@ -1,0 +1,24 @@
+# SA14-095 · Interface Assembly
+
+Ward-Beck Systems sub-assembly SA14-095. A circuit-board assembly used inside modules and products; issues A, B … are kept here together.
+
+## Used in
+
+[M5200](https://wardbecksystems.github.io/WBSps.ca/PAGES/M5200.html) · [M5200A](https://wardbecksystems.github.io/WBSps.ca/PAGES/M5200A.html)
+
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
+| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
+| [MANUALS/](MANUALS/) | parts lists, manual pages |
+| [PHOTOS/](PHOTOS/) | photographs of the board |
+| [OCR/](OCR/) | the note of every file |
+
+## Drawings (in the module and console repos)
+
+- [1985 - M5200 - 14-095-02-001 - INTERFACE ASSEMBLY SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5200/1985%20-%20M5200%20-%2014-095-02-001%20-%20INTERFACE%20ASSEMBLY%20SCHEMATIC.jpg)
+- [1985 - M5200 - B 14-095-06-001 - SA14-095 - INTERFACE ASSEMBLY - COMPONENT LAYOUT.jpg](https://wardbecksystems.github.io/WBSps.ca/Modules/COMPUTERS/M5200/1985%20-%20M5200%20-%20B%2014-095-06-001%20-%20SA14-095%20-%20INTERFACE%20ASSEMBLY%20-%20COMPONENT%20LAYOUT.jpg)
+
+---
+© Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
